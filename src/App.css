@@ -1,0 +1,13 @@
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 20px auto;
+}
+
+.heading {
+  text-align: center;
+  margin-top: 50px;
+}
